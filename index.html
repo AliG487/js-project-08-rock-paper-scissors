@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Rock Paper Scissors</title>
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Rock Paper Scissors Game</h1>
+
+      <div class="score-board">
+        Score: You <span id="player-score">0</span> | CPU
+        <span id="computer-score">0</span>
+      </div>
+
+      <div class="choices">
+        <button class="choice-btn" id="rock">
+          <span class="emoji">✊🏻</span>
+          <span>ROCK</span>
+        </button>
+
+        <button class="choice-btn" id="paper">
+          <span class="emoji">✋🏻</span>
+          <span>PAPER</span>
+        </button>
+
+        <button class="choice-btn" id="scissors">
+          <span class="emoji">✌🏻</span>
+          <span>SCISSORS</span>
+        </button>
+      </div>
+
+      <div class="game-info">
+        <div class="hands-show">
+          You chose:
+
+          <img src="img/rock-usr.png" alt="" id="usr-choice" />
+        </div>
+        <div class="hands-show">
+          Computer Chose:
+
+          <img src="img/rock-comp.png" alt="" id="comp-choice" />
+        </div>
+      </div>
+
+      <div class="result" id="result">Make your move!</div>
+
+      <button class="play-again-btn">Play Again</button>
+    </div>
+  </body>
+</html>
